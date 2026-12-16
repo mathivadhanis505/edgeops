@@ -1,0 +1,14 @@
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: infra/docker/DockerFile
+
+    image: edgeops-api:0.1.0
+    container_name: edgeops-api
+
+    ports:
+      - "8000:8000"
+
+    restart: unless-stopped
